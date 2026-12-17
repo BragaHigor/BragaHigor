@@ -18,29 +18,43 @@ Além da implementação, participo de decisões técnicas, documentação de ar
 
 ## Projetos em destaque
 
-### [Challenge MGL](https://github.com/BragaHigor/challenge-mgl)
+### [RetakeB - Counter-Strike — Game Browser]
 
-Aplicação full stack de um blog, construída com **Next.js 15, React 19, TypeScript, Node.js, Express e MongoDB**.
+Projeto de jogo para navegador inspirado em **Counter-Strike**.
 
-O projeto possui filtros de conteúdo, integração com API REST, cache, documentação com Swagger, testes unitários, Docker e pipeline de CI/CD com GitHub Actions.
+[Aplicação](https://retakeb.com.br/) [Repositório](https://github.com/BragaHigor/game-browser-counter-striker)
 
-[Aplicação](https://front-blog-nine.vercel.app/) · [Front-end](https://github.com/BragaHigor/challenge-mgl) · [Back-end](https://github.com/BragaHigor/challenge-mgl-back)
+### [ThreadFlow]
 
-### [Dogs Next](https://github.com/BragaHigor/dogs-next)
+Landing page institucional desenvolvida com **Next.js 16, React 19, TypeScript e Tailwind CSS 4**.
 
-Rede social de fotos desenvolvida com **Next.js e TypeScript**.
+Conta com design responsivo, componentes reutilizáveis, interações e animações, renderização estática, otimizações de SEO e arquitetura com Server e Client Components.
 
-Possui autenticação, recuperação de senha, publicação e exclusão de fotos, comentários, perfis de usuários, paginação, rotas paralelas e painel de estatísticas.
+[Site](https://threadflow.com.br) · [Código](https://github.com/BragaHigor/site-threadflow)
 
-[Aplicação](https://dogs-next-sandy.vercel.app/) · [Código](https://github.com/BragaHigor/dogs-next)
+### [Maestri Advocacia]
 
-### [Encinas & Braga Border Collie](https://github.com/BragaHigor/border-collie-puppies)
+Site institucional para escritório de advocacia, desenvolvido com **Next.js, React, TypeScript e Tailwind CSS**.
 
-Site responsivo desenvolvido com **Next.js 15, React 19, TypeScript e Tailwind CSS** para apresentação de filhotes.
+Inclui calculadora informativa de prazos, formulário de contato com integração ao WhatsApp ou e-mail, navegação responsiva, testes automatizados e instrumentação de GA4 e Google Ads com gerenciamento de consentimento.
 
-Inclui páginas dinâmicas, filtros, galeria de imagens, animações, otimizações de SEO e contato personalizado pelo WhatsApp.
+[Site](https://www.maestriadv.com.br) · [Código](https://github.com/BragaHigor/maestri-advocacia)
 
-[Aplicação](https://border-collie-puppies.vercel.app/) · [Código](https://github.com/BragaHigor/border-collie-puppies)
+### [Kurio — NFT Marketplace]
+
+Marketplace de NFTs desenvolvido com **React, TypeScript, TanStack Router, TanStack Query, Tailwind CSS e Socket.IO**.
+
+Inclui catálogo com filtros, autenticação simulada, favoritos, carrinho, checkout fictício, carteiras, internacionalização, testes automatizados com Playwright, Docker e CI/CD.
+
+[Aplicação](https://jungle-gaming-challenge-prd.vercel.app) · [Código](https://github.com/BragaHigor/jungle-gaming-challenge)
+
+### [Lucky Canopy — Jungle Gaming]
+
+Aplicação full stack com demonstração interativa de jogo de três rolos, desenvolvida com **Next.js 16, React 19, TypeScript, PostgreSQL, Tailwind CSS e Socket.IO**.
+
+Possui sessões persistidas, API, transações e idempotência, atualização em tempo real, internacionalização, testes com Vitest e CI/CD pelo GitHub Actions. Utiliza apenas créditos fictícios.
+
+[Aplicação](https://jungle-gaming-inky.vercel.app/) · [Código](https://github.com/BragaHigor/jungle-gaming)
 
 ## Tecnologias e ferramentas
 
