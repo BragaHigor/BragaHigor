@@ -22,7 +22,7 @@ Além da implementação, participo de decisões técnicas, documentação de ar
 
 Projeto de jogo para navegador inspirado em **Counter-Strike**.
 
-[Aplicação](https://retakeb.com.br/) [Repositório](https://github.com/BragaHigor/game-browser-counter-striker)
+https://retakeb.com.br/
 
 ### [ThreadFlow]
 
@@ -30,7 +30,7 @@ Landing page institucional desenvolvida com **Next.js 16, React 19, TypeScript e
 
 Conta com design responsivo, componentes reutilizáveis, interações e animações, renderização estática, otimizações de SEO e arquitetura com Server e Client Components.
 
-[Site](https://threadflow.com.br) · [Código](https://github.com/BragaHigor/site-threadflow)
+https://threadflow.com.br · [Código](https://github.com/BragaHigor/site-threadflow)
 
 ### [Maestri Advocacia]
 
@@ -38,7 +38,7 @@ Site institucional para escritório de advocacia, desenvolvido com **Next.js, Re
 
 Inclui calculadora informativa de prazos, formulário de contato com integração ao WhatsApp ou e-mail, navegação responsiva, testes automatizados e instrumentação de GA4 e Google Ads com gerenciamento de consentimento.
 
-[Site](https://www.maestriadv.com.br) · [Código](https://github.com/BragaHigor/maestri-advocacia)
+https://www.maestriadv.com.br · [Código](https://github.com/BragaHigor/maestri-advocacia)
 
 ### [Kurio — NFT Marketplace]
 
@@ -46,15 +46,15 @@ Marketplace de NFTs desenvolvido com **React, TypeScript, TanStack Router, TanSt
 
 Inclui catálogo com filtros, autenticação simulada, favoritos, carrinho, checkout fictício, carteiras, internacionalização, testes automatizados com Playwright, Docker e CI/CD.
 
-[Aplicação](https://jungle-gaming-challenge-prd.vercel.app) · [Código](https://github.com/BragaHigor/jungle-gaming-challenge)
+https://jungle-gaming-challenge-prd.vercel.app · [Código](https://github.com/BragaHigor/jungle-gaming-challenge)
 
-### [Lucky Canopy — Jungle Gaming]
+### [Lucky Canopy]
 
 Aplicação full stack com demonstração interativa de jogo de três rolos, desenvolvida com **Next.js 16, React 19, TypeScript, PostgreSQL, Tailwind CSS e Socket.IO**.
 
 Possui sessões persistidas, API, transações e idempotência, atualização em tempo real, internacionalização, testes com Vitest e CI/CD pelo GitHub Actions. Utiliza apenas créditos fictícios.
 
-[Aplicação](https://jungle-gaming-inky.vercel.app/) · [Código](https://github.com/BragaHigor/jungle-gaming)
+https://jungle-gaming-inky.vercel.app/ · [Código](https://github.com/BragaHigor/jungle-gaming)
 
 ## Tecnologias e ferramentas
 
